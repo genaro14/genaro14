@@ -2,16 +2,12 @@
 
 # Genaro Pennone
 
-**Developer Manager · Fullstack Developer**
-
-I am a passionate developer with experience creating interactive websites and applications, backend strong, who loves software crafting and technology.
-
 <a href="https://gpdev.com.ar/"><img alt="See my page" src="https://img.shields.io/static/v1?style=for-the-badge&label=&message=See%20my%20page%20%E2%86%92&color=020202&labelColor=020202" /></a>
 <a href="https://genaro14.github.io/minimalCv/"><img alt="View full resume" src="https://img.shields.io/static/v1?style=for-the-badge&label=&message=Full%20resume&color=222222" /></a>
 
 <br clear="both">
 
-## Software crafting, backend strong
+## Software crafting, building solutions
 
 Today I'm a **developer manager** at a digital agency, leading a team of five to six people who build products for large clients. I got here as the team's **tech lead**, after working as a **software engineer** for a mobile carrier and as a **developer and associate** at a tech cooperative: 10 years of building software in all.
 
