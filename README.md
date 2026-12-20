@@ -1,6 +1,8 @@
+# Genaro Pennone
+
 <img align="right" width="150" src="icon.svg" alt="Genaro Pennone logo" />
 
-# Genaro Pennone
+🌐 [gpdev.com.ar](https://gpdev.com.ar/)
 
 <a href="https://gpdev.com.ar/"><img alt="See my page" src="https://img.shields.io/static/v1?style=for-the-badge&label=&message=See%20my%20page%20%E2%86%92&color=020202&labelColor=020202" /></a>
 <a href="https://genaro14.github.io/minimalCv/"><img alt="View full resume" src="https://img.shields.io/static/v1?style=for-the-badge&label=&message=Full%20resume&color=222222" /></a>
