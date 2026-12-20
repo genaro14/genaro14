@@ -1,35 +1,41 @@
+<img align="right" width="150" src="icon.svg" alt="Genaro Pennone logo" />
+
 # Genaro Pennone
-<br clear="both">
 
-Hi!,  I'm a **Fullstack developer**, committed to contributing to innovative and efficient development teams.     
+**Developer Manager · Fullstack Developer**
 
-Currently i am working at [Portinos ](https://agencia.portinos.com/)
-<br clear="both">
-You probably want to go see my page here: [Site](https://genaro14.github.io/genaro14/)
-<img align="right" height="150" src="https://media.giphy.com/media/Z1BTGhofioRxK/giphy.gif?cid=790b7611zv0mufg5qj9945m2eivz0nsnb0f00m2w1nj2gp8x&ep=v1_gifs_search&rid=giphy.gif&ct=g"  />
- 
- ### 💻 Tech Stack:
-![Javascript](https://img.shields.io/badge/javascript-%23404d59.svg?style=for-the-badge&logo=javascript) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white) 
-![Node.js](https://img.shields.io/badge/node.js-%23404d59.svg?style=for-the-badge&logo=node.js&logoColor=white) 
-![PHP](https://img.shields.io/badge/PHP-%23404d59.svg?style=for-the-badge&logo=php&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-<br clear="both">
+I am a passionate developer with experience creating interactive websites and applications, backend strong, who loves software crafting and technology.
 
-![tools](https://img.shields.io/static/v1?style=for-the-badge&label=&message=tools:&color=111)
-![docker](https://img.shields.io/static/v1?style=for-the-badge&logo=docker&label=&message=docker&color=36465D&logoColor=AAA)
-![git](https://img.shields.io/static/v1?style=for-the-badge&logo=git&label=&message=git&color=36465D&logoColor=AAA)
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=genaro14&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-<a href="https://linkedin.com/in/genaro14">
-  <img align="left" alt="Genaro's LinkedIn" src="https://img.shields.io/static/v1?style=for-the-badge&logo=linkedin&label=&message=LinkedIn&color=0077B5&logoColor=FFFFFF" />
-</a>
-<a href="mailto:genaropennone@gmail.com">
-  <img align="left" alt="Genaro's Email address" src="https://img.shields.io/static/v1?style=for-the-badge&logo=gmail&label=&message=Email&color=DB4437&logoColor=FFFFFF" />
-</a>
+<a href="https://gpdev.com.ar/"><img alt="See my page" src="https://img.shields.io/static/v1?style=for-the-badge&label=&message=See%20my%20page%20%E2%86%92&color=020202&labelColor=020202" /></a>
+<a href="https://genaro14.github.io/minimalCv/"><img alt="View full resume" src="https://img.shields.io/static/v1?style=for-the-badge&label=&message=Full%20resume&color=222222" /></a>
 
 <br clear="both">
-    
-[![](https://visitcount.itsvg.in/api?id=genaro14&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## Software crafting, backend strong
+
+Today I'm a **developer manager** at a digital agency, leading a team of five to six people who build products for large clients. I got here as the team's **tech lead**, after working as a **software engineer** for a mobile carrier and as a **developer and associate** at a tech cooperative: 10 years of building software in all.
+
+## Technologies
+
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=for-the-badge&logo=javascript&logoColor=AD87ED)
+![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=for-the-badge&logo=typescript&logoColor=AD87ED)
+![React](https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=AD87ED)
+![Next.js](https://img.shields.io/badge/Next.js-222222?style=for-the-badge&logo=nextdotjs&logoColor=AD87ED)
+![Node.js](https://img.shields.io/badge/Node.js-222222?style=for-the-badge&logo=nodedotjs&logoColor=AD87ED)
+![PHP](https://img.shields.io/badge/PHP-222222?style=for-the-badge&logo=php&logoColor=AD87ED)
+![SQL](https://img.shields.io/badge/SQL-222222?style=for-the-badge&logo=mysql&logoColor=AD87ED)
+![HTML](https://img.shields.io/badge/HTML-222222?style=for-the-badge&logo=html5&logoColor=AD87ED)
+![CSS](https://img.shields.io/badge/CSS-222222?style=for-the-badge&logo=css3&logoColor=AD87ED)
+![Docker](https://img.shields.io/badge/Docker-222222?style=for-the-badge&logo=docker&logoColor=AD87ED)
+![Git](https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=AD87ED)
+![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=AD87ED)
+
+**Strengths:** Collaboration · Adaptability · Problem Solving · Positivity · Data Structures
+
+
+## Contact Me
+
+If you have any questions or comments, please get in touch.
+
+<a href="mailto:genaropennone@gmail.com"><img alt="Email" src="https://img.shields.io/static/v1?style=for-the-badge&logo=gmail&label=&message=Email&color=222222&logoColor=AD87ED" /></a>
+<a href="https://www.linkedin.com/in/gpennone/"><img alt="LinkedIn" src="https://img.shields.io/static/v1?style=for-the-badge&label=&message=LinkedIn&color=222222" /></a>
