@@ -27,9 +27,6 @@ Today I'm a **developer manager** at a digital agency, leading a team of five to
 ![Git](https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=AD87ED)
 ![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=AD87ED)
 
-**Strengths:** Collaboration · Adaptability · Problem Solving · Positivity · Data Structures
-
-
 ## Contact Me
 
 If you have any questions or comments, please get in touch.
